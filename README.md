@@ -1,10 +1,10 @@
 # Mountain Car DQN
 
-[![Python](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
-[![PyTorch](https://img.shields.io/badge/PyTorch-2.0+-red.svg)](https://pytorch.org/)
-[![Gymnasium](https://img.shields.io/badge/Gymnasium-0.29+-green.svg)](https://gymnasium.farama.org/)
-
 A Deep Q-Network (DQN) implementation that solves the classic Mountain Car reinforcement learning problem from OpenAI Gym.
+
+## MountainCar simulation
+
+![Car Simulation](dqn.gif)
 
 ## What This Project Does
 
@@ -16,13 +16,6 @@ The implementation includes:
 - Model persistence and loading
 - Performance visualization and evaluation
 - GIF generation for trained agent demonstrations
-
-## Why This Project Is Useful
-
-- **Educational Value**: Learn DQN fundamentals through a clean, well-documented implementation
-- **Benchmarking**: Compare different hyperparameters and training strategies
-- **Visualization**: Generate training plots and agent behavior GIFs
-- **Extensible**: Easy to modify for other Gym environments or DQN variants
 
 ## Getting Started
 
@@ -37,7 +30,7 @@ The implementation includes:
 1. Clone the repository:
    ```bash
    git clone <repository-url>
-   cd mountain-car-dqn
+   cd Deep-Q-Network-for-MountainCar-v0
    ```
 
 2. Create a virtual environment:
@@ -105,15 +98,7 @@ Key hyperparameters you can modify in the notebook:
 | `BUFFER_SIZE` | 10000 | Replay buffer capacity |
 | `EPS_DECAY` | 80000 | Epsilon decay rate |
 
-## Project Structure
 
-```
-mountain-car-dqn/
-├── dqn.ipynb          # Main training notebook
-├── best_model.pth     # Trained model weights
-├── dqn.gif           # Generated demonstration
-└── README.md         # This file
-```
 
 ## Dependencies
 
@@ -122,37 +107,3 @@ mountain-car-dqn/
 - `numpy` - Numerical computations
 - `matplotlib` - Plotting and visualization
 - `imageio` - GIF generation
-
-## Getting Help
-
-- **Issues**: Report bugs or request features via GitHub Issues
-- **Discussions**: Join community discussions for questions and ideas
-- **Documentation**: 
-  - [PyTorch Documentation](https://pytorch.org/docs/)
-  - [Gymnasium Documentation](https://gymnasium.farama.org/)
-  - [Mountain Car Environment](https://gymnasium.farama.org/environments/classic_control/mountain_car/)
-
-## Contributing
-
-We welcome contributions! Please see our [Contributing Guidelines](CONTRIBUTING.md) for details on:
-
-- Code style and standards
-- Testing requirements
-- Pull request process
-- Development setup
-
-### Development Setup
-
-1. Fork the repository
-2. Create a feature branch: `git checkout -b feature/your-feature`
-3. Make your changes and test thoroughly
-4. Submit a pull request
-
-## License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## Acknowledgments
-
-- Based on the classic DQN paper: [Human-level control through deep reinforcement learning](https://www.nature.com/articles/nature14236)
-- Uses the [Mountain Car environment](https://gymnasium.farama.org/environments/classic_control/mountain_car/) from Gymnasium
